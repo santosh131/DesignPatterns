@@ -12,7 +12,7 @@ namespace Strategy
             _strategyFactory = strategyFactory;
         }
 
-        public void ExecuteStrategy(string strategyType)
+        public void Execute(string strategyType)
         {
              var strategy = _strategyFactory(strategyType);
              strategy.ExecuteStrategy();
