@@ -4,16 +4,17 @@
     <Platform Name="Mixed Platforms" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="Behavioral/Pipeline/Pipeline.csproj" />
+  <Project Path="Behavioral/Strategy/Strategy.csproj" />
   <Project Path="Creational/AbstractFactoryPattern/AbstractFactoryPattern.csproj" Id="9d3becaa-1397-47cc-8dff-ad4e88fa716c">
     <Build Solution="*|x86" Project="false" />
   </Project>
   <Project Path="Creational/Builder/Builder.csproj" />
-  <Project Path="Creational/Prototype/Prototype.csproj" />
-  <Project Path="Creational/Singleton/Singleton.csproj" />
   <Project Path="Creational/FactoryPattern/FactoryPattern.csproj" Id="26cd38a9-d2b8-4587-a700-48c0eb798d91">
     <Build Solution="*|x86" Project="false" />
   </Project>
+  <Project Path="Creational/Prototype/Prototype.csproj" />
+  <Project Path="Creational/Singleton/Singleton.csproj" />
   <Project Path="DesignPatternsClientApp/DesignPatternsClientApp.csproj" />
   <Project Path="Structural/Decorator/Decorator.csproj" />
-  <Project Path="Behavioral/Strategy/Strategy.csproj" />
 </Solution>
