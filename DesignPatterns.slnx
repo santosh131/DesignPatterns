@@ -16,5 +16,6 @@
   <Project Path="Creational/Prototype/Prototype.csproj" />
   <Project Path="Creational/Singleton/Singleton.csproj" />
   <Project Path="DesignPatternsClientApp/DesignPatternsClientApp.csproj" />
+  <Project Path="Structural/Adapter/Adapter.csproj" />
   <Project Path="Structural/Decorator/Decorator.csproj" />
 </Solution>
